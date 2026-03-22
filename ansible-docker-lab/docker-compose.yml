@@ -1,0 +1,14 @@
+services:
+  node1:
+    build: .
+    container_name: node1
+    ports:
+      - "3001:22"   # SSH
+      - "8081:80"   # HTTP nginx
+
+  node2:
+    build: .
+    container_name: node2
+    ports:
+      - "3002:22"   # SSH
+      - "8082:80"   # HTTP nginx
